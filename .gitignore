@@ -1,0 +1,19 @@
+# Agent transcript and local secrets
+log.txt
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated and local caches
+.cache/
+usage_logs/
+*.usage.jsonl
+
+# Generated submission artifacts
+code.zip
