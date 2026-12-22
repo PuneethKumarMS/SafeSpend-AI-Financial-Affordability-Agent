@@ -121,6 +121,6 @@ The engine is deterministic and the submitted run was fully offline, so the foll
 
 ## Author
 
-**PuneethKumar M S**: [GitHub](https://github.com/PuneethKumarMS) · [LinkedIn](https://www.linkedin.com/in/puneethkumarms)
+**PuneethKumar M S**: [GitHub](https://github.com/PuneethKumarMS) · [LinkedIn](https://www.linkedin.com/in/puneethkumarms) · [Portfolio](https://codolio.com/profile/PuneethKumar_M_S)
 
 The challenge dataset and problem statement belong to HackerRank Orchestrate.
